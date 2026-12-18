@@ -42,3 +42,21 @@ This project uses an Artificial Neural Network (ANN) to predict whether a bank c
 2. Run `codefile.ipynb` to train the model.
 3. Run `prediction.ipynb` to predict customer churn.
 
+## Streamlit Web Application
+
+A user-friendly web interface built using Streamlit to predict customer churn based on customer details.
+
+- Interactive customer input form
+- Churn probability prediction
+- Predict whether a customer is likely to leave the bank
+- Integration with the trained ANN model and preprocessing objects
+
+## How to Run
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+
+
